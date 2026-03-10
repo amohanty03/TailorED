@@ -1,0 +1,24 @@
+data/uploads/
+backend/instance/
+.env
+frontend/.env
+backend/.env
+node_modules/
+__pycache__/
+*.pyc
+
+.venv/
+__pycache__/
+
+# env files
+.env
+frontend/.env
+backend/.env
+
+.git
+node_modules
+frontend/node_modules
+.venv
+data/uploads
+**/*.log
+backend/app.sqlite

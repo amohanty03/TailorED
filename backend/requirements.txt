@@ -1,0 +1,10 @@
+flask
+flask-cors
+sqlalchemy
+pdfplumber
+python-pptx
+requests
+bcrypt
+pyjwt
+python-dotenv
+gTTS
